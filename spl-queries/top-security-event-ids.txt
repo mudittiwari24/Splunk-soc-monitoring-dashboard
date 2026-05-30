@@ -1,0 +1,4 @@
+index=* sourcetype=WinEventLog:Security
+| stats count by EventCode
+| sort - count
+| head 10

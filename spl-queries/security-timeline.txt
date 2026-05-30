@@ -1,0 +1,2 @@
+index=* sourcetype=WinEventLog:Security
+| timechart count
